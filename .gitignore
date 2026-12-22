@@ -22,6 +22,8 @@ go.work.sum
 
 # Python
 .env
+.env.*
+!.env.example
 build/
 develop-eggs/
 dist/
