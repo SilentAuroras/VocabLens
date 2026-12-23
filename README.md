@@ -1,3 +1,3 @@
 # VocabLens
 
-Go service on EKS that maps a URL or RSS feed to a JLPT level
+Go service on AKS that maps a URL or RSS feed to a JLPT level
